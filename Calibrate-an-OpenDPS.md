@@ -8,7 +8,6 @@ OpenDPS-VB uses the same method to calibrate a device like dpsctl.py but I did s
 
 So, how does it work?
 
-![]("D:\Daten\Pictures\OpenDPS-VB\Running.PNG")
 
 
 
